@@ -17,7 +17,7 @@
     "format:check": "oxfmt --check ."
   },
   "private": true,
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.31.0",
   "dependencies": {
     "@angular/common": "22.3.4",
     "@angular/compiler": "22.3.4",
